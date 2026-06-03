@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    @apply bg-gray-50 text-gray-900;
+  }
+
+  [dir="rtl"] {
+    font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .arabic-text {
+    font-family: 'Noto Sans Arabic', Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+    line-height: 1.8;
+  }
+}
